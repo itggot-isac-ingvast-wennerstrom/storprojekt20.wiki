@@ -1,1 +1,1 @@
-Jag har skapat en inloggningssystem med användare som fungerar samt fixat lite med CSS
+Jag har skapat en inloggningssystem med användare som fungerar samt skapat en grundläggande layout med CSS. Lösenordet sparas i databasen i digest form. Om man ska logga in så enkrypteras lösenordet och jämförs sedan med det som är skrivet i databasen.
