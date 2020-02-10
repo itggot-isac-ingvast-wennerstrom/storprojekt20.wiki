@@ -1,0 +1,1 @@
+Idag så har jag programmerat en Insert funktion samt fixat Select funktionen så att den fungerar som den ska. Detta bidrar till MVC strukturen och gör programmeringen av CRUD funktioner lättare. Jag har också skrivit mer kommentarer i min kod så att den ska vara enklare att förstå för någon som inte skrivit den :). 
