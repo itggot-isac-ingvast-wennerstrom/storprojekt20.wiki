@@ -1,0 +1,1 @@
+Idag har jag fixat en bugg som jag har haft problem med i min kod. Efter detta hjälpte jag ett flertal personer vilket tog upp det mesta av lektionen. När jag väl var färdig med det fortsatte jag med att fixa mina bilder som ska ligga på posten. 
